@@ -158,6 +158,19 @@ function renderizar(array $f, string $modo = 'modelos'): array
              . "  <url><loc>" . e($url) . "politica-de-privacidade.html</loc><lastmod>$hoje</lastmod><priority>0.2</priority></url>\n</urlset>\n";
     $robots = $indexar ? "User-agent: *\nAllow: /\n\nSitemap: {$url}sitemap.xml\n" : "User-agent: *\nDisallow: /\n";
 
+    // Página feita sob medida (prévia personalizada): substitui a do modelo. Os campos da ficha continuam
+    // alimentando a proposta, a política de privacidade e o sitemap.
+    $sob = trim((string)($f['html_sob_medida'] ?? ''));
+    if ($sob !== '') {
+        if ($modo === 'exportar') {
+            $sob = (string)preg_replace('#<!--previa-->.*?<!--/previa-->#s', '', $sob);   // tira a faixa "prévia feita pela WGL"
+        } else {
+            $sob = (string)preg_replace('#<meta[^>]+name=["\']robots["\'][^>]*>#i', '', $sob);
+            $sob = (string)preg_replace('#<head([^>]*)>#i', '<head$1>' . "\n" . '<meta name="robots" content="noindex, nofollow">', $sob, 1);
+        }
+        $index = $sob;
+    }
+
     $arquivos = [
         'index.html' => $index,
         'politica-de-privacidade.html' => $politica,

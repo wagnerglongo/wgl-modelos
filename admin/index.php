@@ -431,6 +431,9 @@ if ($p === 'editar') {
       <button class="botao botao-principal" type="button" id="salvar">Salvar e publicar</button>
     </div>
   </div>
+  <?php if (trim((string)($f['html_sob_medida'] ?? '')) !== ''): ?>
+  <p class="aviso aviso-ok">Este site usa uma <b>página feita sob medida</b> (gerada pela prospecção). Ela substitui o visual do modelo: mudar os textos abaixo altera a proposta, o Google e a política de privacidade, mas não a página. Para trocar a página, peça uma nova versão.</p>
+  <?php endif; ?>
   <div class="editor">
     <nav class="indice" id="indice" aria-label="Seções do formulário"></nav>
     <form id="ficha" class="ficha" novalidate></form>
