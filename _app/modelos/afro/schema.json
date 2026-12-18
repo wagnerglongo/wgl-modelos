@@ -1,0 +1,284 @@
+{
+  "nome": "Salão afro e cachos",
+  "descricao": "Cortina de mechas em 3D que muda com o tipo de cabelo, agendador que monta o pedido no WhatsApp, galeria e produtos.",
+  "nichos": "Salões de cachos, crespos, tranças e mega hair",
+  "ordem": 2,
+  "ocultar_comuns": [
+    "depoimentos"
+  ],
+  "secoes": [
+    {
+      "id": "abertura",
+      "titulo": "Abertura do site",
+      "campos": [
+        {
+          "chave": "hero.titulo",
+          "rotulo": "Título",
+          "tipo": "texto",
+          "ajuda": "Use serviço + cidade. Ex.: Especialista em crespos, cachos e tranças em Rio Preto"
+        },
+        {
+          "chave": "hero.subtitulo",
+          "rotulo": "Subtítulo",
+          "tipo": "area"
+        },
+        {
+          "chave": "hero.cta",
+          "rotulo": "Texto do botão",
+          "tipo": "texto"
+        },
+        {
+          "chave": "logo_svg",
+          "rotulo": "Logo em SVG (só os <path>)",
+          "tipo": "area",
+          "ajuda": "Área de desenho 552 x 232. Vazio = aparece o nome curto."
+        },
+        {
+          "chave": "tipo_schema",
+          "rotulo": "Tipo de negócio para o Google",
+          "tipo": "selecao",
+          "opcoes": [
+            [
+              "HairSalon",
+              "Salão de cabelo"
+            ],
+            [
+              "BeautySalon",
+              "Salão de beleza"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "servicos",
+      "titulo": "Serviços",
+      "campos": [
+        {
+          "chave": "servicos_titulo",
+          "rotulo": "Título da seção",
+          "tipo": "texto"
+        },
+        {
+          "chave": "servicos_intro",
+          "rotulo": "Texto ao lado do título",
+          "tipo": "texto"
+        },
+        {
+          "chave": "grupos",
+          "rotulo": "Grupos (um por linha)",
+          "tipo": "linhas"
+        },
+        {
+          "chave": "servicos",
+          "rotulo": "Serviços",
+          "tipo": "lista",
+          "item": "Serviço",
+          "campos": [
+            {
+              "chave": "nome",
+              "rotulo": "Nome",
+              "tipo": "texto"
+            },
+            {
+              "chave": "grupo",
+              "rotulo": "Grupo (igual a um da lista acima)",
+              "tipo": "texto"
+            },
+            {
+              "chave": "descricao",
+              "rotulo": "Descrição curta",
+              "tipo": "texto"
+            },
+            {
+              "chave": "preco",
+              "rotulo": "Preço (R$)",
+              "tipo": "numero",
+              "ajuda": "Vazio = não mostra preço."
+            },
+            {
+              "chave": "a_partir",
+              "rotulo": "Mostrar \"a partir de\"",
+              "tipo": "check"
+            }
+          ]
+        },
+        {
+          "chave": "texturas",
+          "rotulo": "Sugestões por tipo de cabelo",
+          "tipo": "lista",
+          "ajuda": "Aparecem quando a pessoa escolhe o tipo de cabelo na abertura.",
+          "item": "Tipo",
+          "campos": [
+            {
+              "chave": "tipo",
+              "rotulo": "Tipo",
+              "tipo": "selecao",
+              "opcoes": [
+                [
+                  "liso",
+                  "Liso"
+                ],
+                [
+                  "ondulado",
+                  "Ondulado"
+                ],
+                [
+                  "cacheado",
+                  "Cacheado"
+                ],
+                [
+                  "crespo",
+                  "Crespo"
+                ],
+                [
+                  "tranca",
+                  "Com tranças"
+                ]
+              ]
+            },
+            {
+              "chave": "servicos",
+              "rotulo": "Serviços sugeridos",
+              "tipo": "texto",
+              "ajuda": "Nomes iguais aos da lista, separados por vírgula."
+            },
+            {
+              "chave": "frase",
+              "rotulo": "Frase na cena da abertura",
+              "tipo": "texto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agenda",
+      "titulo": "Agendador",
+      "ajuda": "Os dias vêm dos horários de atendimento.",
+      "campos": [
+        {
+          "chave": "agenda.titulo",
+          "rotulo": "Título",
+          "tipo": "texto"
+        },
+        {
+          "chave": "agenda.intro",
+          "rotulo": "Texto",
+          "tipo": "area"
+        }
+      ]
+    },
+    {
+      "id": "produtos",
+      "titulo": "Produtos",
+      "ajuda": "Envie a imagem na seção Fotos e informe aqui o número dela (1 = a primeira). Produto marcado como exemplo só aparece na prévia.",
+      "campos": [
+        {
+          "chave": "produtos_titulo",
+          "rotulo": "Título da seção",
+          "tipo": "texto"
+        },
+        {
+          "chave": "produtos_intro",
+          "rotulo": "Texto ao lado do título",
+          "tipo": "texto"
+        },
+        {
+          "chave": "produtos",
+          "rotulo": "Produtos",
+          "tipo": "lista",
+          "item": "Produto",
+          "campos": [
+            {
+              "chave": "nome",
+              "rotulo": "Nome",
+              "tipo": "texto"
+            },
+            {
+              "chave": "detalhe",
+              "rotulo": "Detalhe",
+              "tipo": "texto"
+            },
+            {
+              "chave": "preco",
+              "rotulo": "Preço (R$)",
+              "tipo": "numero"
+            },
+            {
+              "chave": "foto",
+              "rotulo": "Nº da foto (seção Fotos)",
+              "tipo": "numero"
+            },
+            {
+              "chave": "desenho",
+              "rotulo": "Desenho, se não tiver foto",
+              "tipo": "selecao",
+              "opcoes": [
+                [
+                  "creme",
+                  "Pote"
+                ],
+                [
+                  "oleo",
+                  "Frasco"
+                ],
+                [
+                  "touca",
+                  "Touca"
+                ]
+              ]
+            },
+            {
+              "chave": "exemplo",
+              "rotulo": "É só um exemplo (some no site final)",
+              "tipo": "check"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "localizacao",
+      "titulo": "Posição no mapa",
+      "campos": [
+        {
+          "chave": "geo.lat",
+          "rotulo": "Latitude",
+          "tipo": "texto",
+          "ajuda": "Ex.: -20.8117"
+        },
+        {
+          "chave": "geo.lng",
+          "rotulo": "Longitude",
+          "tipo": "texto"
+        },
+        {
+          "chave": "rodape_texto",
+          "rotulo": "Texto do rodapé",
+          "tipo": "texto",
+          "ajuda": "Ex.: beleza afro em São José do Rio Preto"
+        }
+      ]
+    },
+    {
+      "id": "cores",
+      "titulo": "Cores",
+      "ajuda": "Deixe em branco para usar as cores do modelo.",
+      "campos": [
+        {
+          "chave": "cores.destaque",
+          "rotulo": "Dourado",
+          "tipo": "cor",
+          "padrao": "#d9a334"
+        },
+        {
+          "chave": "cores.escuro",
+          "rotulo": "Castanho",
+          "tipo": "cor",
+          "padrao": "#2a120b"
+        }
+      ]
+    }
+  ]
+}

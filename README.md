@@ -31,6 +31,8 @@ O modelo **pediatria** (`_app/modelos/pediatria/`) é para pediatra com consult�
 
 O modelo **loja** (`_app/modelos/loja/`) é para semijoias, moda, cosméticos e presentes: vitrine com 3 peças na abertura, coleção com filtro por categoria e sacola lateral. A pessoa ajusta as quantidades e o pedido sai pronto no WhatsApp (peças, códigos, valores, total, nome e cidade). Nada é pago nem gravado no servidor: a sacola fica no `localStorage` do navegador de quem compra. A foto de cada produto é o número da foto na seção Fotos (sem foto aparece um desenho da categoria) e a galeria solta fica escondida (`$M['ocultar'] = ['fotos']`). Os produtos entram no JSON-LD como `Offer` com preço e disponibilidade. Demonstração: `demo-semijoias/`.
 
+O modelo **afro** (`_app/modelos/afro/`) é para salões de cachos, crespos e tranças. Tem página própria: `modelo.php` monta o HTML inteiro e o entrega por `html_sob_medida`, então não usa o `_base.php`. A abertura é uma cortina de mechas em 3D (`cabelo.js`, WebGL2 sem biblioteca) que muda de textura conforme o tipo de cabelo escolhido; para quando sai da tela e respeita "reduzir movimento". O agendador junta serviço, dia (dos horários da ficha) e período numa mensagem de WhatsApp, sem gravar nada. Na prévia sem fotos, a galeria mostra quadros marcados "Espaço para a foto do salão"; no site exportado, quadros vazios e produtos marcados como exemplo somem. Fontes e imagens vão embutidas no HTML.
+
 Um modelo pode esconder seções comuns que não servem ao nicho com `"ocultar_comuns"` no `schema.json` (e `$M['ocultar']` no `modelo.php`: `sobre`, `depoimentos` ou `fotos`), pode incluir um bloco antes do endereço em `$B['contato']` e uma linha no rodapé em `$B['rodape']`.
 
 ## O que fica fora do Git

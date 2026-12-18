@@ -1,0 +1,267 @@
+{
+  "modelo": "afro",
+  "slug": "demo-salao-afro",
+  "dominio": "",
+  "nome": "Salão Trança e Cacho",
+  "nome_curto": "Trança e Cacho",
+  "situacao": "demonstracao",
+  "tipo_schema": "HairSalon",
+  "faixa_preco": "",
+  "documento": "",
+  "whatsapp": "5500000000000",
+  "telefone_exibicao": "(11) 0000-0000",
+  "instagram": "",
+  "email": "",
+  "mensagem_padrao": "Olá! Vim pelo site do Salão Trança e Cacho e quero agendar um horário.",
+  "cta_topo": "Agendar",
+  "cta_final": "Agendar pelo WhatsApp",
+  "cores": {},
+  "logo_svg": "",
+  "seo": {
+    "titulo": "Salão Trança e Cacho | Crespos, cachos e tranças em São Paulo",
+    "descricao": "Salão de beleza afro em São Paulo. Permanente afro, soltura de cachos, tranças e mega hair. Agende pelo WhatsApp."
+  },
+  "hero": {
+    "titulo": "Crespos, cachos e tranças em São Paulo",
+    "subtitulo": "Atendimento com hora marcada para cabelos crespos, cacheados e ondulados.",
+    "cta": "Agendar um horário"
+  },
+  "texturas": [
+    {
+      "tipo": "liso",
+      "servicos": "Corte, Alisamento e relaxamento, Hidratação",
+      "frase": "Corte, alisamento e brilho para quem gosta do fio reto."
+    },
+    {
+      "tipo": "ondulado",
+      "servicos": "Corte, Mechas, Hidratação",
+      "frase": "Movimento leve, com corte e mechas que acompanham a onda."
+    },
+    {
+      "tipo": "cacheado",
+      "servicos": "Soltura de cachos, Permanente afro, Terapia capilar",
+      "frase": "Cacho solto e definido, com forma e movimento."
+    },
+    {
+      "tipo": "crespo",
+      "servicos": "Permanente afro, Soltura de cachos, Terapia capilar",
+      "frase": "Volume, forma e cuidado para o crespo ser crespo."
+    },
+    {
+      "tipo": "tranca",
+      "servicos": "Tranças, Mega hair, Penteado",
+      "frase": "Curta, longa, fina ou grossa. Traga a sua ideia."
+    }
+  ],
+  "servicos_titulo": "Serviços",
+  "servicos_intro": "Escolha o que você quer fazer. O pedido já sai montado para o WhatsApp.",
+  "grupos": [
+    "Cachos, crespos e tranças",
+    "Corte, cor e liso",
+    "Festas e noivas",
+    "Unhas, pele e olhar"
+  ],
+  "servicos": [
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Permanente afro",
+      "preco": "",
+      "descricao": "Para dar forma e definição aos cachos."
+    },
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Soltura de cachos",
+      "preco": "",
+      "descricao": "Para deixar o cacho mais aberto e com movimento."
+    },
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Tranças",
+      "preco": "",
+      "descricao": "Mande uma foto de referência e combine o modelo e o tamanho."
+    },
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Mega hair",
+      "preco": "",
+      "descricao": "Mais comprimento e volume, liso ou cacheado."
+    },
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Terapia capilar",
+      "preco": "",
+      "descricao": "Cuidado do couro cabeludo e dos fios."
+    },
+    {
+      "grupo": "Cachos, crespos e tranças",
+      "nome": "Hidratação",
+      "preco": "",
+      "descricao": "Para devolver maciez e brilho."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Corte",
+      "preco": "",
+      "descricao": "Em cabelo crespo, cacheado, ondulado ou liso."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Coloração",
+      "preco": "",
+      "descricao": "Para mudar o tom ou cobrir os brancos."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Mechas",
+      "preco": "",
+      "descricao": "Pontos de luz para iluminar o cabelo."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Alisamento e relaxamento",
+      "preco": "",
+      "descricao": "Para quem quer o fio liso ou mais solto."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Plástica de fios e botox capilar",
+      "preco": "",
+      "descricao": "Para alinhar os fios e dar brilho."
+    },
+    {
+      "grupo": "Corte, cor e liso",
+      "nome": "Redução de volume",
+      "preco": "",
+      "descricao": "Para quem prefere menos volume no dia a dia."
+    },
+    {
+      "grupo": "Festas e noivas",
+      "nome": "Penteado",
+      "preco": "",
+      "descricao": "Para festa, formatura ou casamento."
+    },
+    {
+      "grupo": "Festas e noivas",
+      "nome": "Maquiagem",
+      "preco": "",
+      "descricao": "Para festa, formatura ou casamento."
+    },
+    {
+      "grupo": "Festas e noivas",
+      "nome": "Noivas",
+      "preco": "",
+      "descricao": "Cabelo e maquiagem para o grande dia."
+    },
+    {
+      "grupo": "Unhas, pele e olhar",
+      "nome": "Manicure e pedicure",
+      "preco": "",
+      "descricao": ""
+    },
+    {
+      "grupo": "Unhas, pele e olhar",
+      "nome": "Spa dos pés",
+      "preco": "",
+      "descricao": ""
+    },
+    {
+      "grupo": "Unhas, pele e olhar",
+      "nome": "Sobrancelhas e cílios",
+      "preco": "",
+      "descricao": ""
+    },
+    {
+      "grupo": "Unhas, pele e olhar",
+      "nome": "Limpeza de pele",
+      "preco": "",
+      "descricao": ""
+    },
+    {
+      "grupo": "Unhas, pele e olhar",
+      "nome": "Depilação",
+      "preco": "",
+      "descricao": ""
+    }
+  ],
+  "agenda": {
+    "titulo": "Peça seu horário",
+    "intro": "Escolha o serviço e o dia. O pedido vai pronto para o WhatsApp do salão, que confirma com você."
+  },
+  "fotos_titulo": "Trabalhos do salão",
+  "fotos": [],
+  "produtos_titulo": "Para cuidar em casa",
+  "produtos_intro": "Aqui entram os produtos que o salão vende, com foto e preço. O pedido chega pelo WhatsApp.",
+  "produtos": [
+    {
+      "nome": "Creme para pentear",
+      "detalhe": "Para definir os cachos",
+      "preco": "",
+      "desenho": "creme",
+      "exemplo": true
+    },
+    {
+      "nome": "Óleo finalizador",
+      "detalhe": "Para brilho e pontas",
+      "preco": "",
+      "desenho": "oleo",
+      "exemplo": true
+    },
+    {
+      "nome": "Touca de cetim",
+      "detalhe": "Para dormir sem desmanchar o penteado",
+      "preco": "",
+      "desenho": "touca",
+      "exemplo": true
+    }
+  ],
+  "sobre": {
+    "titulo": "Seu cabelo do seu jeito",
+    "paragrafos": [
+      "O salão atende cabelos crespos, cacheados e ondulados com hora marcada."
+    ]
+  },
+  "diferenciais": [],
+  "depoimentos": [],
+  "faq": [
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "Escolha o serviço e o dia no site e envie o pedido pelo WhatsApp."
+    },
+    {
+      "pergunta": "Vocês atendem todos os tipos de cabelo?",
+      "resposta": "Sim. Conte como é o seu cabelo e o salão orienta o melhor serviço."
+    }
+  ],
+  "local_titulo": "Onde fica",
+  "endereco": {
+    "rua": "Rua das Acácias, 480",
+    "bairro": "Centro",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": ""
+  },
+  "geo": {
+    "lat": "",
+    "lng": ""
+  },
+  "horarios": [
+    {
+      "dias": "Terça a sábado",
+      "schema": [
+        "ter",
+        "qua",
+        "qui",
+        "sex",
+        "sab"
+      ],
+      "abre": "08:00",
+      "fecha": "18:00"
+    },
+    {
+      "dias": "Domingo e segunda",
+      "fechado": true
+    }
+  ],
+  "horario_obs": "Em feriados, confirme pelo WhatsApp.",
+  "rodape_texto": "beleza afro em São Paulo"
+}
