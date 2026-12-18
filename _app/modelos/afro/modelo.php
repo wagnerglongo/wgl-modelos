@@ -95,7 +95,7 @@ ob_start(); ?><!doctype html>
 <meta property="og:image" content="<?= e($fotoCapa) ?>">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="<?= e($favic) ?>">
-<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.IntersectionObserver)document.documentElement.className='anima'+(innerHeight>=540?' cena':'')</script>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.IntersectionObserver)document.documentElement.className='anima'+(innerHeight>=540&&innerWidth>=768?' cena':'')</script>
 <style>
 @font-face{font-family:Gloock;src:url(<?= $b64('fontes/gloock.woff2', 'font/woff2') ?>) format("woff2");font-display:swap}
 @font-face{font-family:Jost;src:url(<?= $b64('fontes/jost.woff2', 'font/woff2') ?>) format("woff2");font-weight:100 900;font-display:swap}

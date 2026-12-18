@@ -168,14 +168,19 @@ section[id]{scroll-margin-top:var(--topo,5rem)}
 .atalho{position:fixed;z-index:9;inset:auto 1rem 1rem auto;background:#000;color:#fff;border:1.5px solid var(--ouro);padding:.85rem 1.3rem;font-weight:500;line-height:1.2;text-decoration:none}.atalho[hidden]{display:none}
 
 @media (max-width:47.99rem){
- .abertura,.faixa~main .abertura{min-height:max(44rem,calc(100svh - 4.6rem))}
- .fase-frase{margin-top:.5rem}.abertura-texto .acoes{gap:.6rem}
- .abertura-texto::before{content:"";position:absolute;z-index:-1;inset:-4rem 0 -3rem;background:linear-gradient(transparent,rgb(0 0 0/.7) 6rem,#000 13rem)}
- .abertura-texto .botao{width:100%}.cena .abertura-texto .botao-linha{display:none}.cena .abertura h1{font-size:clamp(2.2rem,10.6vw,2.75rem)}.cena .tipos{margin-top:1.4rem}
+ .abertura,.faixa~main .abertura{--alt:max(31rem,calc(100svh - var(--topo,4.6rem) - var(--faixa,0px) - 5.75rem));min-height:var(--alt)}
+ .cortina{inset:0 0 auto;height:var(--alt)}.abertura:has(.tipos-dica:not(:empty)){min-height:calc(var(--alt) + 4.1rem)}
+ .servicos{padding-top:1.9rem}.servicos .cab{margin-bottom:1.75rem}
+ .tipos label.vez span{border-color:var(--ouro);color:var(--ouro)}
+.abertura-texto .acoes{gap:.6rem}
+ .abertura-texto::before{content:"";position:absolute;z-index:-1;inset:-3rem 0 -3rem;background:linear-gradient(transparent,rgb(0 0 0/.72) 5rem,#000 11rem)}
+ .abertura-texto .botao{width:100%}.abertura-texto .botao-linha{display:none}.abertura h1{font-size:clamp(1.95rem,9.1vw,2.75rem)}.tipos{margin-top:1.4rem}
  .faixa{flex-wrap:nowrap;font-size:.8125rem;gap:.75rem;white-space:nowrap}.abertura-texto p{margin:.9rem 0 1.25rem}
  .tipos-lista{flex-wrap:nowrap;overflow-x:auto;margin-inline:-1.25rem;padding:3px 1.25rem;scrollbar-width:none}.tipos fieldset{display:block;min-width:0;width:100%}.tipos legend{float:none;margin-bottom:.5rem}.tipos span{white-space:nowrap}
- .em-fase .tipos-dica{min-height:3.1em}.cena .abertura:not(.em-fase) .tipos-dica{display:none}
+ .tipos-dica{min-height:3.1em}.tipos-dica:empty{display:none}
  .local .botao{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-@media (max-height:40rem) and (max-width:47.99rem){.cena .abertura-texto .botao-linha{display:none}.cena .abertura h1{font-size:2.2rem}}
+@media (max-height:40rem) and (max-width:47.99rem){.abertura h1{font-size:2.1rem}}
+/* celular baixo (navegador do WhatsApp): tira o subtítulo para a próxima seção aparecer */
+@media (max-width:47.99rem) and (max-height:43.5rem){.abertura,.faixa~main .abertura{--alt:max(25rem,calc(100svh - var(--topo,4.6rem) - var(--faixa,0px) - 5.75rem))}.abertura-texto>p{display:none}.abertura-texto .acoes{margin-top:1.1rem}}
