@@ -184,3 +184,14 @@ section[id]{scroll-margin-top:var(--topo,5rem)}
 @media (max-height:40rem) and (max-width:47.99rem){.abertura h1{font-size:2.1rem}}
 /* celular baixo (navegador do WhatsApp): tira o subtítulo para a próxima seção aparecer */
 @media (max-width:47.99rem) and (max-height:43.5rem){.abertura,.faixa~main .abertura{--alt:max(25rem,calc(100svh - var(--topo,4.6rem) - var(--faixa,0px) - 5.75rem))}.abertura-texto>p{display:none}.abertura-texto .acoes{margin-top:1.1rem}}
+
+/* cantos: pílula no que se toca, curva suave nos quadros */
+.botao,.escolher,.tipos span,.periodos span,.escolhidos button,.atalho{border-radius:999px}
+.dias span{border-radius:1.1rem}
+.agenda select,.agenda input:not([type=radio]){border-radius:1.1rem;padding-inline:1.25rem}
+.agenda select{background-position:right 1.15rem center}
+.pedido{border-radius:1.75rem}
+.mosaico figure,.vitrine-foto{border-radius:1.25rem}
+.mapa{border-radius:1.5rem;overflow:hidden}
+.botao,.escolher{overflow:hidden}
+.tipos span{padding-inline:1.15rem}.periodos span{padding-inline:1.3rem}
